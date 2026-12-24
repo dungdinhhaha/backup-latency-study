@@ -1,0 +1,6 @@
+*.pem
+*.key
+known_hosts
+pgdata/
+__pycache__/
+*.log
